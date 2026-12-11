@@ -290,7 +290,7 @@ ai-constructs/
 - **构造**：具体机制，八节专论；
 - **构造类**：一组目的相同、接口位置相同、可互相替换但机制不同的构造，只做综述，不合并成员。
 
-构造通过 `class` 指向所属类（最多一个）；标签 `tags` 可多个，与类不同。引用可以指向构造或类。类页成员列表由 registry 生成。详见 `docs/07-construct-class.md`。
+构造通过 `class` 指向所属类（最多一个）；类决定物理目录 `constructs/K-xxxx/`，无类放 `_none/`；标签 `tags` 可多个，不参与目录。引用可以指向构造或类。类页成员列表由 registry 生成。详见 `docs/07-construct-class.md`。
 
 
 ---
