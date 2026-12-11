@@ -22,6 +22,12 @@
    "type": "string",
    "minLength": 1
   },
+  "aliases": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
   "kind": {
    "enum": [
     "理论",
@@ -37,9 +43,30 @@
     "未实现"
    ]
   },
+  "maturity": {
+   "enum": [
+    "理论",
+    "原型",
+    "生产",
+    "已衰退"
+   ]
+  },
+  "tier": {
+   "enum": [
+    "核心",
+    "重要",
+    "参考"
+   ]
+  },
+  "boundary": {
+   "type": "boolean"
+  },
   "one_line": {
    "type": "string",
    "maxLength": 120
+  },
+  "problem": {
+   "type": "string"
   },
   "quote": {
    "type": "string"
@@ -63,6 +90,27 @@
    "items": {
     "type": "string"
    }
+  },
+  "predecessors": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "addresses_gap_of": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "succeeded_by": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "tradeoff": {
+   "type": "string"
   },
   "first_seen": {
    "type": "string"
