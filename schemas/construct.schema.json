@@ -123,6 +123,24 @@
    "items": {
     "type": "string"
    }
+  },
+  "atomic": {
+   "type": "boolean"
+  },
+  "composed_of": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "merged_from": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "page": {
+   "type": "string"
   }
  },
  "additionalProperties": true
