@@ -152,10 +152,17 @@
    "type": "array",
    "items": {
     "type": "string"
-   }
+   },
+   "description": "C- 或 K- 前缀"
   },
   "appendix": {
    "type": "string"
+  },
+  "class": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
   }
  },
  "additionalProperties": true

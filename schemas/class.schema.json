@@ -1,0 +1,41 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "ConstructClass",
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "one_line",
+  "members"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "one_line": {
+   "type": "string"
+  },
+  "definition": {
+   "type": "string"
+  },
+  "members": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "dimensions": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "interchangeability": {
+   "type": "string"
+  }
+ },
+ "additionalProperties": true
+}
