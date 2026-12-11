@@ -16,7 +16,7 @@ export function validateConstruct(c) {
 export function validateSource(s) {
   const errs = [];
   if (!s.id) errs.push("missing id");
-  if (!s.url) errs.push("missing url");
+  if (!s.url && !s.metadata_missing) errs.push("missing url");
   if (!s.title) errs.push("missing title");
   return errs;
 }

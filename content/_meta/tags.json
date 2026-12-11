@@ -22,5 +22,113 @@
   "label": "项目",
   "parent": null,
   "dir": "projects"
+ },
+ {
+  "id": "theories/memory",
+  "label": "记忆",
+  "parent": "theories",
+  "dir": "memory"
+ },
+ {
+  "id": "theories/context",
+  "label": "上下文",
+  "parent": "theories",
+  "dir": "context"
+ },
+ {
+  "id": "theories/runtime",
+  "label": "运行时",
+  "parent": "theories",
+  "dir": "runtime"
+ },
+ {
+  "id": "theories/orchestration",
+  "label": "编排",
+  "parent": "theories",
+  "dir": "orchestration"
+ },
+ {
+  "id": "theories/tooling",
+  "label": "工具",
+  "parent": "theories",
+  "dir": "tooling"
+ },
+ {
+  "id": "theories/protocol",
+  "label": "协议",
+  "parent": "theories",
+  "dir": "protocol"
+ },
+ {
+  "id": "theories/evolution",
+  "label": "演化",
+  "parent": "theories",
+  "dir": "evolution"
+ },
+ {
+  "id": "theories/state",
+  "label": "状态",
+  "parent": "theories",
+  "dir": "state"
+ },
+ {
+  "id": "theories/permission",
+  "label": "权限与安全",
+  "parent": "theories",
+  "dir": "permission"
+ },
+ {
+  "id": "theories/evaluation",
+  "label": "评测与观测",
+  "parent": "theories",
+  "dir": "evaluation"
+ },
+ {
+  "id": "theories/skill",
+  "label": "技能",
+  "parent": "theories",
+  "dir": "skill"
+ },
+ {
+  "id": "theories/misc",
+  "label": "未归类",
+  "parent": "theories",
+  "dir": "misc"
+ },
+ {
+  "id": "theories/memory/compression",
+  "label": "记忆/压缩",
+  "parent": "theories/memory",
+  "dir": "compression"
+ },
+ {
+  "id": "theories/memory/retrieval",
+  "label": "记忆/检索",
+  "parent": "theories/memory",
+  "dir": "retrieval"
+ },
+ {
+  "id": "theories/orchestration/topology",
+  "label": "编排/拓扑",
+  "parent": "theories/orchestration",
+  "dir": "topology"
+ },
+ {
+  "id": "theories/orchestration/delegation",
+  "label": "编排/委派",
+  "parent": "theories/orchestration",
+  "dir": "delegation"
+ },
+ {
+  "id": "theories/tooling/registry",
+  "label": "工具/注册表",
+  "parent": "theories/tooling",
+  "dir": "registry"
+ },
+ {
+  "id": "theories/runtime/sandbox",
+  "label": "运行时/沙箱",
+  "parent": "theories/runtime",
+  "dir": "sandbox"
  }
 ]

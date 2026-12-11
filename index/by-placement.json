@@ -1,0 +1,14 @@
+{
+ "theories/misc": 849,
+ "theories/state": 239,
+ "theories/context": 392,
+ "theories/memory": 727,
+ "theories/protocol": 432,
+ "theories/skill": 135,
+ "theories/tooling": 339,
+ "theories/evolution": 188,
+ "theories/permission": 469,
+ "theories/orchestration": 524,
+ "theories/runtime": 306,
+ "theories/evaluation": 69
+}

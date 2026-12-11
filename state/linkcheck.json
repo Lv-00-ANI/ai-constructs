@@ -1,0 +1,1123 @@
+[
+ {
+  "id": "S-0003",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0005",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0010",
+  "url": "https://github.com/agentsmd/agents.md",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0007",
+  "url": "https://github.com/0x4m4/hexstrike-ai",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0008",
+  "url": "https://github.com/1jehuang/jcode",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0013",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0004",
+  "url": "https://openalex.org/W4417095241",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0009",
+  "url": "https://github.com/affaan-m/ECC",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0012",
+  "url": "https://github.com/anomalyco/opencode",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0011",
+  "url": "https://github.com/amosblomqvist/learnharness",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0014",
+  "url": "https://github.com/camel-ai/camel",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0001",
+  "url": "https://openalex.org/W4417150317",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0016",
+  "url": "https://github.com/cft0808/edict",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0017",
+  "url": "https://github.com/chenhg5/cc-connect",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0019",
+  "url": "https://github.com/cline/cline",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0018",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0015",
+  "url": "https://github.com/can1357/oh-my-pi",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0002",
+  "url": "https://openalex.org/W4416895257",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0021",
+  "url": "https://github.com/codewhale-hq/Codewhale",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0023",
+  "url": "https://github.com/CursorTouch/Windows-MCP",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0020",
+  "url": "https://github.com/CodebuffAI/freebuff",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0022",
+  "url": "https://github.com/conductor-oss/conductor",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0024",
+  "url": "https://github.com/earendil-works/pi",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0027",
+  "url": "https://github.com/gastownhall/beads",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0031",
+  "url": "https://github.com/google/ax",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0029",
+  "url": "https://github.com/google-labs-code/design.md",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0028",
+  "url": "https://github.com/getpaseo/paseo",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0035",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0025",
+  "url": "https://github.com/emcie-co/parlant",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0030",
+  "url": "https://github.com/googleapis/mcp-toolbox",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0032",
+  "url": "https://github.com/hangwin/mcp-chrome",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0034",
+  "url": "https://github.com/herdrdev/herdr",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0036",
+  "url": "https://github.com/HKUDS/DeepCode",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0026",
+  "url": "https://github.com/FoundationAgents/MetaGPT",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0037",
+  "url": "https://github.com/HKUDS/OpenHarness",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0033",
+  "url": "https://github.com/headroomlabs-ai/headroom",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0038",
+  "url": "https://github.com/humanlayer/humanlayer",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0006",
+  "url": "https://openalex.org/W7162340582",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0040",
+  "url": "https://github.com/Kilo-Org/kilocode",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0039",
+  "url": "https://github.com/JuliusBrussee/caveman",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0043",
+  "url": "https://github.com/mindfold-ai/Trellis",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0041",
+  "url": "https://github.com/langchain-ai/deepagents",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0042",
+  "url": "https://github.com/microsoft/playwright-mcp",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0044",
+  "url": "https://github.com/mksglu/context-mode",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0045",
+  "url": "https://github.com/multica-ai/multica",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0048",
+  "url": "https://github.com/openai/symphony",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0050",
+  "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0047",
+  "url": "https://github.com/openai/swarm",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0049",
+  "url": "https://github.com/openinterpreter/openinterpreter",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0051",
+  "url": "https://github.com/ParadevAI/Paradev",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0053",
+  "url": "https://github.com/PrefectHQ/fastmcp",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0052",
+  "url": "https://github.com/plandex-ai/plandex",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0054",
+  "url": "https://github.com/QwenLM/qwen-code",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0058",
+  "url": "https://github.com/xai-org/grok-build",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0060",
+  "url": "https://github.com/yc-software/qm",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0055",
+  "url": "https://github.com/rohitg00/agentmemory",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0064",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0065",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0066",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0056",
+  "url": "https://github.com/ruvnet/ruflo",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0068",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0069",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0070",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0057",
+  "url": "https://github.com/tinyhumansai/openhuman",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0072",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0059",
+  "url": "https://github.com/xerj-org/xerj",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0074",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0063",
+  "url": "https://github.com/zilliztech/claude-context",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0061",
+  "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0062",
+  "url": "https://github.com/zhayujie/CowAgent",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0073",
+  "url": "https://openalex.org/W4403666347",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0079",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0080",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0081",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0082",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0083",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0067",
+  "url": "https://openalex.org/W4403344644",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0085",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0086",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0071",
+  "url": "https://openalex.org/W4403578677",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0088",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0089",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0090",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0091",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0092",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0093",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0078",
+  "url": "https://openalex.org/W4404401752",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0046",
+  "url": "https://github.com/openai/codex",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0084",
+  "url": "https://openalex.org/W4406840428",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0097",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0098",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0099",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0100",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0095",
+  "url": "https://openalex.org/W4407759090",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0102",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0103",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0076",
+  "url": "https://openalex.org/W4403885061",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0101",
+  "url": "https://openalex.org/W4409657236",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0075",
+  "url": "https://openalex.org/W4403884021",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0077",
+  "url": "https://openalex.org/W4403885480",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0108",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0087",
+  "url": "https://openalex.org/W4407092799",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0094",
+  "url": "https://openalex.org/W4407632353",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0096",
+  "url": "https://openalex.org/W4407806895",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0112",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0113",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0106",
+  "url": "https://openalex.org/W4410637025",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0115",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0111",
+  "url": "https://openalex.org/W4411119636",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0105",
+  "url": "https://openalex.org/W4410636983",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0118",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0110",
+  "url": "https://openalex.org/W4411119575",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0114",
+  "url": "https://openalex.org/W4411232609",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0121",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0122",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0109",
+  "url": "https://openalex.org/W4411119406",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0124",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0119",
+  "url": "https://openalex.org/W4412354933",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0104",
+  "url": "https://openalex.org/W4410636386",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0116",
+  "url": "https://openalex.org/W4411449940",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0125",
+  "url": "https://openalex.org/W4412886821",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0129",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0130",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0107",
+  "url": "https://openalex.org/W4410887780",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0120",
+  "url": "https://openalex.org/W4412394909",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0126",
+  "url": "https://openalex.org/W4412887806",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0134",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0128",
+  "url": "https://openalex.org/W4412888697",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0136",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0137",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0138",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0139",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0117",
+  "url": "https://openalex.org/W4411523059",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0141",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0142",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0123",
+  "url": "https://openalex.org/W4412505633",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0144",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0133",
+  "url": "https://openalex.org/W4412889809",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0146",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0147",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0148",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0149",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0131",
+  "url": "https://openalex.org/W4412889739",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0151",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0127",
+  "url": "https://openalex.org/W4412888620",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0132",
+  "url": "https://openalex.org/W4412889788",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0154",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0140",
+  "url": "https://openalex.org/W4412945204",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0150",
+  "url": "https://openalex.org/W4414261328",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0157",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0158",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0159",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0145",
+  "url": "https://openalex.org/W4413157003",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0143",
+  "url": "https://openalex.org/W4412945563",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0135",
+  "url": "https://openalex.org/W4412889943",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0163",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0162",
+  "url": "https://openalex.org/W4414768977",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0153",
+  "url": "https://openalex.org/W4414360988",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0166",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0152",
+  "url": "https://openalex.org/W4414322231",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0156",
+  "url": "https://openalex.org/W4414489295",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0169",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0170",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0155",
+  "url": "https://openalex.org/W4414430448",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0172",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0173",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0174",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0164",
+  "url": "https://openalex.org/W4414789984",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0160",
+  "url": "https://openalex.org/W4414625998",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0177",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0178",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0179",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0161",
+  "url": "https://openalex.org/W4414757783",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0165",
+  "url": "https://openalex.org/W4414790031",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0182",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0183",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0171",
+  "url": "https://openalex.org/W4414878028",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0185",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0186",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0187",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0175",
+  "url": "https://openalex.org/W4414971614",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0189",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0167",
+  "url": "https://openalex.org/W4414810229",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0180",
+  "url": "https://openalex.org/W4415016570",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0181",
+  "url": "https://openalex.org/W4415025988",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0193",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0194",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0176",
+  "url": "https://openalex.org/W4414977110",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0196",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0184",
+  "url": "https://openalex.org/W4415090754",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0198",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0199",
+  "url": "",
+  "status": "SKIP"
+ },
+ {
+  "id": "S-0191",
+  "url": "https://openalex.org/W4415273654",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0200",
+  "url": "https://openalex.org/W4415945867",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0190",
+  "url": "https://openalex.org/W4415257516",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0197",
+  "url": "https://openalex.org/W4415344867",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0192",
+  "url": "https://openalex.org/W4415286535",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0168",
+  "url": "https://openalex.org/W4414815240",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0195",
+  "url": "https://openalex.org/W4415337305",
+  "status": "OK",
+  "code": 200
+ },
+ {
+  "id": "S-0188",
+  "url": "https://openalex.org/W4415154443",
+  "status": "OK",
+  "code": 200
+ }
+]

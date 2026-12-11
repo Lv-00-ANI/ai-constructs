@@ -38,9 +38,9 @@ export async function render({ limit = 0 } = {}) {
   for (const c of constructs) {
     if (limit && n >= limit) break;
     n++;
-    const placement = tagPath(c.placement || "").join("/") || "_unplaced";
+    const placement = tagPath(c.placement || "theories/_unplaced").join("/");
     const classId = c.class || null;
-    const dir = classId ? path.join(THEORIES, placement, classId) : path.join(THEORIES, placement);
+    const dir = classId ? path.join(CONTENT, placement, classId) : path.join(CONTENT, placement);
     const file = path.join(dir, c.id + ".md");
     const body = [
       fm({
@@ -119,8 +119,8 @@ export async function render({ limit = 0 } = {}) {
     classes.get(c.class).push(c);
   }
   for (const [k, members] of classes) {
-    const placement = tagPath((members[0] && members[0].placement) || "").join("/") || "_unplaced";
-    const dir = path.join(THEORIES, placement, k);
+    const placement = tagPath((members[0] && members[0].placement) || "theories/_unplaced").join("/");
+    const dir = path.join(CONTENT, placement, k);
     const body = [
       fm({ id: k, type: "class", members: members.map(m => m.id) }),
       "",
