@@ -163,6 +163,15 @@
    "items": {
     "type": "string"
    }
+  },
+  "canonical": {
+   "type": "boolean"
+  },
+  "canonical_of": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
   }
  },
  "additionalProperties": true
