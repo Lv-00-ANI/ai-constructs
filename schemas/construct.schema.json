@@ -141,6 +141,21 @@
   },
   "page": {
    "type": "string"
+  },
+  "used_by_incomplete": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  },
+  "cites_constructs": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "appendix": {
+   "type": "string"
   }
  },
  "additionalProperties": true
