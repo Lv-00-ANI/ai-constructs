@@ -61,3 +61,25 @@ plugins/
 2. 输出统一 source 结构；
 3. 在配置里启用；
 4. 不需要改 `pipeline/` 主干代码。
+
+
+## 5 当前与后续
+
+**现在启用（v0）**
+
+| 插件 | 类型 | 说明 |
+|---|---|---|
+| `openalex` | source | 论文系统化采集，关键词与翻阅深度可配 |
+| `github` | source | 仓库系统化采集，唯一主动枚举的代码托管平台 |
+| `heuristic` | source | agent 自由检索与人工线索，不扩词 |
+| `paper` | extractor | 读全文抽构造 |
+| `repo` | extractor | 读 docs 与源码抽构造 |
+| `scope` | filter | 黑盒替换测试与排除清单 |
+
+**后续候选（成熟一个加一个，不改主干）**
+
+GitLab、Gitee、Hugging Face、npm、PyPI、MCP Registry、OpenReview、ar5iv 之外的 PDF 源、社区平台（HN、Reddit、Product Hunt）等。
+
+## 6 为什么先少后多
+
+数据源多，维护成本高。先把三个主通道跑通，验证 schema、去重、提取质量；新来源以插件形式加入，只需实现 manifest 与统一输出，主干与页面不动。等某个来源的收益被验证，再投入维护。
