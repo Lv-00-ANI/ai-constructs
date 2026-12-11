@@ -11,6 +11,8 @@
 5. 合并：同名与同构合并，保留多来源；
 6. 发布：更新 `data/registry.jsonl` 与当日快照。
 
+项目设计见 [docs/PROJECT-DESIGN.md](docs/PROJECT-DESIGN.md)。
+
 ## 目录
 
 - `docs/` 方法、边界、schema、流水线、复核协议
