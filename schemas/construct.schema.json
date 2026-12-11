@@ -164,7 +164,11 @@
    "items": {
     "type": "string"
    },
-   "description": "自由标签，可多个"
+   "description": "检索标签，可多个"
+  },
+  "placement": {
+   "type": "string",
+   "description": "落点标签 id，决定物理目录"
   }
  },
  "additionalProperties": true
