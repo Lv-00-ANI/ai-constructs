@@ -1,0 +1,19 @@
+# 构建产物与派生索引：全部可从 content/ 重建，不入库
+index/
+site/
+.dsh-kb/
+
+# 依赖与包管理器缓存
+node_modules/
+.npm-cache/
+
+# 系统与编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 本地临时文件
+*.tmp
+*.log

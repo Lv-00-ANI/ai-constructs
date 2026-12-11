@@ -1,0 +1,21 @@
+# 原始与中间产物（不进仓库）
+pool/
+_work/
+work/
+tmp/
+tmp9/
+tmp_a7/
+cache/
+.a11_scratch/
+*.log
+
+# 私有数据（含密钥、服务器信息、旧仓库历史）
+_private/
+
+# 站点与依赖
+platform/知识库/node_modules/
+platform/知识库/site/
+platform/知识库/.dsh-kb/
+platform/知识库/.npm-cache/
+**/node_modules/
+.tmp/

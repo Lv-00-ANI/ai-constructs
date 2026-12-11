@@ -1,0 +1,126 @@
+{
+  "https://arxiv.org/abs/2309.15217": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Ragas: Automated Evaluation of Retrieval Augmented Generation"
+  },
+  "https://arxiv.org/abs/2401.15391": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries"
+  },
+  "https://arxiv.org/abs/2406.16008": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Found in the Middle: Calibrating Positional Attention Bias Improves Long Context Utilization"
+  },
+  "https://arxiv.org/abs/2411.00744": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG"
+  },
+  "https://arxiv.org/abs/2501.00309": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Retrieval-Augmented Generation with Graphs (GraphRAG)"
+  },
+  "https://arxiv.org/abs/2501.09136": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG"
+  },
+  "https://arxiv.org/abs/2502.17129": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Thus Spake Long-Context Large Language Model"
+  },
+  "https://arxiv.org/abs/2506.05690": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation"
+  },
+  "https://arxiv.org/abs/2510.15253": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Scaling Beyond Context: A Survey of Multimodal Retrieval-Augmented Generation for Document Understanding"
+  },
+  "https://arxiv.org/abs/2510.22344": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "FAIR-RAG: Faithful Adaptive Iterative Refinement for Retrieval-Augmented Generation"
+  },
+  "https://arxiv.org/abs/2601.05264": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Engineering the RAG Stack: A Comprehensive Review of the Architecture and Trust Frameworks for RAG Systems"
+  },
+  "https://arxiv.org/abs/2602.06052": {
+    "file": "资料列表\\批次-20261020-1148-deepseek-v41-flash.md",
+    "name": "A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents"
+  },
+  "https://arxiv.org/abs/2604.08224": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Externalization in LLM Agents: A Unified Review of Memory, Skills, Protocols and Harness Engineering"
+  },
+  "https://arxiv.org/abs/2604.11623": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Context Kubernetes: Declarative Orchestration of Enterprise Knowledge for Agentic AI Systems"
+  },
+  "https://arxiv.org/abs/2605.06614": {
+    "file": "资料列表\\批次-20261017-0000-sample.md",
+    "name": "SkillOS: Learning Skill Curation for Self-Evolving Agents"
+  },
+  "https://arxiv.org/abs/2605.27825": {
+    "file": "资料列表\\批次-20261020-1148-deepseek-v41-flash.md",
+    "name": "MRMMIA: Membership Inference Attacks on Memory in Chat Agents"
+  },
+  "https://arxiv.org/abs/2606.21553": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Dissecting Agentic RAG: A Component Ablation for Multi-Hop QA with a Local 7B Model"
+  },
+  "https://arxiv.org/abs/2606.24322": {
+    "file": "资料列表\\批次-20261020-1148-deepseek-v41-flash.md",
+    "name": "Securing LLM-Agent Long-Term Memory Against Poisoning: Non-Malleable, Origin-Bound Authority with Machine-Checked Guarantees"
+  },
+  "https://arxiv.org/abs/2607.13157": {
+    "file": "资料列表\\批次-20261020-1148-deepseek-v41-flash.md",
+    "name": "Oracle Agent Memory as an Enterprise Memory Substrate for Long-Horizon AI Agents"
+  },
+  "https://arxiv.org/abs/2609.00749": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "ContextPipe: Database-Inspired Context Assembly for Long-Horizon Agents"
+  },
+  "https://arxiv.org/abs/2610.07309": {
+    "file": "资料列表\\批次-20261020-1148-deepseek-v41-flash.md",
+    "name": "The Right Memory in the Wrong Context: Verifying Retrieval Admissibility in Long-Term Agent Memory"
+  },
+  "https://github.com/akitaonrails/ai-memory": {
+    "file": "资料列表\\批次-20261020-1148-deepseek-v41-flash.md",
+    "name": "akitaonrails/ai-memory"
+  },
+  "https://github.com/meirtz/awesome-context-engineering": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "Awesome-Context-Engineering"
+  },
+  "https://github.com/memvid/memvid": {
+    "file": "资料列表\\批次-20261020-1148-deepseek-v41-flash.md",
+    "name": "memvid/memvid"
+  },
+  "https://github.com/rlaope/oh-my-hermes": {
+    "file": "资料列表\\批次-20261020-1148-deepseek-v41-flash.md",
+    "name": "rlaope/oh-my-hermes"
+  },
+  "https://github.com/sci-m-wang/opence": {
+    "file": "资料列表\\批次-20261021-1243-deepseek-v41-flash.md",
+    "name": "OpenCE (Open Context Engineering)"
+  },
+  "https://github.com/sgl-project/sglang": {
+    "file": "资料列表\\批次-20261017-0000-sample.md",
+    "name": "SGLang"
+  },
+  "https://github.com/tigerless-labs/agent-memory": {
+    "file": "资料列表\\批次-20261020-1148-deepseek-v41-flash.md",
+    "name": "tigerless-labs/agent-memory"
+  },
+  "https://github.com/topoteretes/cognee": {
+    "file": "资料列表\\批次-20261020-1148-deepseek-v41-flash.md",
+    "name": "topoteretes/cognee"
+  },
+  "https://github.com/vllm-project/vllm": {
+    "file": "资料列表\\批次-20261017-0000-sample.md",
+    "name": "vLLM"
+  },
+  "https://modelcontextprotocol.io": {
+    "file": "资料列表\\批次-20261017-0000-sample.md",
+    "name": "Model Context Protocol"
+  }
+}

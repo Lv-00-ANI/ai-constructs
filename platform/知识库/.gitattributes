@@ -1,0 +1,18 @@
+# 统一使用 LF，避免 Windows 检出时被转成 CRLF 导致内容哈希漂移
+* text=auto eol=lf
+
+# 明确文本类型
+*.md    text
+*.mjs   text
+*.js    text
+*.json  text
+*.css   text
+*.yml   text
+*.yaml  text
+
+# 二进制
+*.png   binary
+*.jpg   binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary

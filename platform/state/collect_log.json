@@ -1,0 +1,284 @@
+{
+  "batches": [
+    {
+      "batch_file": "资料列表/批次-20261021-1211-deepseek-v41-flash.md",
+      "topic": "LLM 推理引擎与 Serving",
+      "model": "deepseek-v4.1-flash",
+      "started_at": "",
+      "finished_at": "2026-10-21T12:12:40+08:00",
+      "queries": [
+        {
+          "q": "vLLM PagedAttention efficient memory management LLM serving",
+          "source": "auto",
+          "returned": 9
+        },
+        {
+          "q": "SGLang RadixAttention structured generation language model programs",
+          "source": "auto",
+          "returned": 7
+        },
+        {
+          "q": "Orca continuous batching iteration-level scheduling serving LLM",
+          "source": "auto",
+          "returned": 7
+        },
+        {
+          "q": "speculative decoding inference acceleration draft model",
+          "source": "auto",
+          "returned": 9
+        },
+        {
+          "q": "DistServe disaggregating prefill and decoding for goodput-optimized LLM serving",
+          "source": "auto",
+          "returned": 7
+        },
+        {
+          "q": "llm-d distributed inference Kubernetes vLLM gateway",
+          "source": "auto",
+          "returned": 7
+        }
+      ],
+      "stats": {
+        "search_returned": 46,
+        "skipped_seen": 0,
+        "skipped_similar": 0,
+        "dropped_irrelevant": 0,
+        "fetch_failed": 0,
+        "written": 12,
+        "rejected": 0,
+        "warnings": 2,
+        "self_consistent": false
+      },
+      "errors": [],
+      "check": {
+        "format_errors": 0,
+        "unreachable": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "batch_file": "资料列表/批次-20261021-1213-deepseek-v41-flash.md",
+      "topic": "上下文工程与检索增强",
+      "model": "deepseek-v4.1-flash",
+      "started_at": "",
+      "finished_at": "2026-10-21T12:15:43+08:00",
+      "queries": [
+        {
+          "q": "context engineering LLM agents",
+          "source": "auto",
+          "returned": 20
+        },
+        {
+          "q": "retrieval augmented generation survey",
+          "source": "auto",
+          "returned": 20
+        },
+        {
+          "q": "context engineering survey LLM",
+          "source": "arxiv",
+          "returned": 20
+        },
+        {
+          "q": "agentic RAG retrieval agent framework github",
+          "source": "github",
+          "returned": 4
+        },
+        {
+          "q": "\"context engineering\" agents memory compression long horizon",
+          "source": "arxiv",
+          "returned": 20
+        },
+        {
+          "q": "agentic retrieval-augmented generation multi-hop reasoning benchmark",
+          "source": "arxiv",
+          "returned": 20
+        },
+        {
+          "q": "context rot lost in the middle long context degradation",
+          "source": "arxiv",
+          "returned": 20
+        },
+        {
+          "q": "RAG framework open source github retrieval augmented generation library",
+          "source": "github",
+          "returned": 0
+        },
+        {
+          "q": "self-RAG self-reflective retrieval augmented generation",
+          "source": "arxiv",
+          "returned": 20
+        },
+        {
+          "q": "anthropic context engineering effective agents blog",
+          "source": "auto",
+          "returned": 11
+        },
+        {
+          "q": "GraphRAG knowledge graph retrieval augmented generation microsoft",
+          "source": "auto",
+          "returned": 13
+        },
+        {
+          "q": "modular RAG pipeline framework llama_index haystack",
+          "source": "github",
+          "returned": 0
+        },
+        {
+          "q": "RAG retrieval",
+          "source": "github",
+          "returned": 15
+        },
+        {
+          "q": "agentic context engineering ACE evolving context playbook",
+          "source": "arxiv",
+          "returned": 20
+        },
+        {
+          "q": "context window management prompt compression KV cache agent memory",
+          "source": "arxiv",
+          "returned": 20
+        },
+        {
+          "q": "context engineering memory agent",
+          "source": "github",
+          "returned": 15
+        }
+      ],
+      "stats": {
+        "search_returned": 238,
+        "skipped_seen": 4,
+        "skipped_similar": 0,
+        "dropped_irrelevant": 234,
+        "fetch_failed": 0,
+        "written": 0,
+        "rejected": 0,
+        "warnings": 0,
+        "note": "dropped_irrelevant 由程序按差额回填，含 AI 未采纳与重复计数",
+        "self_consistent": true
+      },
+      "errors": [],
+      "check": {
+        "format_errors": 0,
+        "unreachable": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "batch_file": "资料列表/批次-20261021-1243-deepseek-v41-flash.md",
+      "topic": "上下文工程与检索增强",
+      "model": "deepseek-v4.1-flash",
+      "started_at": "",
+      "finished_at": "2026-10-21T12:46:33+08:00",
+      "queries": [
+        {
+          "q": "context engineering LLM agents survey",
+          "source": "auto",
+          "returned": 11
+        },
+        {
+          "q": "retrieval augmented generation survey",
+          "source": "arxiv",
+          "returned": 20
+        },
+        {
+          "q": "agentic RAG benchmark multi-hop retrieval",
+          "source": "arxiv",
+          "returned": 20
+        },
+        {
+          "q": "context rot long context degradation LLM",
+          "source": "arxiv",
+          "returned": 15
+        },
+        {
+          "q": "awesome context engineering",
+          "source": "awesome",
+          "returned": 0
+        },
+        {
+          "q": "context compression prompt caching KV cache offloading agent memory framework github",
+          "source": "github",
+          "returned": 0
+        },
+        {
+          "q": "awesome retrieval augmented generation RAG list",
+          "source": "awesome",
+          "returned": 0
+        },
+        {
+          "q": "Lost in the Middle long context retrieval position bias",
+          "source": "arxiv",
+          "returned": 20
+        },
+        {
+          "q": "context engineering LLM",
+          "source": "github",
+          "returned": 20
+        },
+        {
+          "q": "RAG framework retrieval augmented generation",
+          "source": "github",
+          "returned": 20
+        },
+        {
+          "q": "agent memory context management",
+          "source": "github",
+          "returned": 15
+        },
+        {
+          "q": "graph retrieval augmented generation GraphRAG",
+          "source": "arxiv",
+          "returned": 15
+        },
+        {
+          "q": "awesome LLM agent memory",
+          "source": "awesome",
+          "returned": 15
+        },
+        {
+          "q": "awesome RAG",
+          "source": "awesome",
+          "returned": 0
+        },
+        {
+          "q": "awesome context engineering LLM agents",
+          "source": "auto",
+          "returned": 11
+        },
+        {
+          "q": "context engineering AI agents effective context LLM production",
+          "source": "arxiv",
+          "returned": 15
+        },
+        {
+          "q": "retrieval augmented generation naive advanced modular RAG paradigm survey Gao",
+          "source": "arxiv",
+          "returned": 15
+        },
+        {
+          "q": "When to use Graphs in RAG GraphRAG-Bench benchmark",
+          "source": "arxiv",
+          "returned": 15
+        }
+      ],
+      "stats": {
+        "search_returned": 227,
+        "skipped_seen": 2,
+        "skipped_similar": 0,
+        "dropped_irrelevant": 206,
+        "fetch_failed": 2,
+        "written": 17,
+        "rejected": 0,
+        "warnings": 0,
+        "note": "dropped_irrelevant 由程序按差额回填，含 AI 未采纳与重复计数",
+        "self_consistent": true
+      },
+      "errors": [],
+      "check": {
+        "format_errors": 0,
+        "unreachable": 0,
+        "duplicates": 0
+      }
+    }
+  ]
+}

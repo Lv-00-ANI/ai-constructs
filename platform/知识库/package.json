@@ -1,0 +1,24 @@
+{
+  "name": "dsh-kb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "个人与 AI 共用的双语学术知识库：纯 Markdown 事实源 + LaTeX 公式 + 四路混合检索",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "bin": {
+    "kb": "./src/cli/main.mjs"
+  },
+  "scripts": {
+    "build": "node src/cli/main.mjs build",
+    "check": "node src/cli/main.mjs check",
+    "search": "node src/cli/main.mjs search",
+    "serve": "node src/cli/main.mjs serve",
+    "test": "node --test --test-isolation=none --test-timeout=60000 \"test/*.test.mjs\""
+  },
+  "dependencies": {
+    "katex": "^0.16.22",
+    "mathjax": "^3.2.2"
+  }
+}

@@ -1,0 +1,43 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Source",
+ "type": "object",
+ "required": [
+  "id",
+  "type",
+  "title",
+  "url"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "type": {
+   "enum": [
+    "paper",
+    "repo",
+    "spec",
+    "blog"
+   ]
+  },
+  "title": {
+   "type": "string"
+  },
+  "url": {
+   "type": "string"
+  },
+  "year": {
+   "type": "integer"
+  },
+  "cites": {
+   "type": "integer"
+  },
+  "stars": {
+   "type": "integer"
+  },
+  "fetched_at": {
+   "type": "string"
+  }
+ },
+ "additionalProperties": true
+}

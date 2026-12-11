@@ -1,0 +1,149 @@
+{
+  "$schema": "./src/contracts/kb-config.schema.json",
+  "version": 1,
+  "contentRoot": "content",
+  "indexRoot": "index",
+  "siteRoot": "site",
+
+  "model": {
+    "types": {
+      "term":     { "label": "词条",           "skeleton": "term" },
+      "project":  { "label": "项目介绍",       "skeleton": "project" },
+      "design":   { "label": "设计与优秀实现", "skeleton": "design" },
+      "category": { "label": "分类说明",       "skeleton": null },
+      "index":    { "label": "索引",           "skeleton": null },
+      "note":     { "label": "笔记",           "skeleton": null }
+    },
+    "statuses": ["draft", "stable", "deprecated"],
+    "origins":  ["textbook", "extracted", "hybrid"]
+  },
+
+  "skeletons": {
+    "term": {
+      "label": "词条五段",
+      "required": [
+        ["定义", "Definition"],
+        ["关键性质", "Properties"],
+        ["形式化表述", "Formalism"],
+        ["关联", "Related"],
+        ["文献", "References"]
+      ]
+    },
+    "project": {
+      "label": "项目介绍六段",
+      "required": [
+        ["它是什么", "What It Is"],
+        ["解决什么问题", "Problem"],
+        ["核心机制", "Mechanism"],
+        ["优秀之处", "Why It Is Good"],
+        ["局限", "Limitations"],
+        ["相关设计", "Related Designs"]
+      ],
+      "minCjk": 500
+    },
+    "design": {
+      "label": "设计六段",
+      "required": [
+        ["问题", "Problem"],
+        ["约束", "Constraints"],
+        ["方案", "Solution"],
+        ["权衡", "Tradeoffs"],
+        ["适用边界", "Scope"],
+        ["实现案例", "Implementations"]
+      ]
+    }
+  },
+
+  "requiredFields": {
+    "lead": { "types": ["term", "project", "design"], "minChars": 40 }
+  },
+
+  "plugins": {
+    "parser": {
+      "frontmatter": "builtin:yaml-lite",
+      "wikilink": "builtin:wikilink",
+      "math": "builtin:latex"
+    },
+    "backends": ["term", "fts5", "vector", "graph"],
+    "embedder": "local-hash-tfidf",
+    "ranker": "rrf",
+    "renderer": "builtin:static-html",
+    "validators": [
+      "schema",
+      "bilingual",
+      "skeleton",
+      "term-coverage",
+      "links",
+      "math",
+      "category",
+      "duplicate"
+    ]
+  },
+
+  "termCoverage": {
+    "mode": "whitelist+wikilink",
+    "whitelist": "_meta/terms-whitelist.md",
+    "enforceWikilinks": true,
+    "allowStubs": true
+  },
+
+  "search": {
+    "rrfK": 60,
+    "topK": 20,
+    "snippetLength": 180,
+    "backends": {
+      "term": { "weight": 1.0, "boostTitle": 3.0, "boostAlias": 2.0 },
+      "fts5": { "weight": 1.0, "tokenizer": "dual" },
+      "vector": { "weight": 0.8, "minSimilarity": 0.05 },
+      "graph": { "weight": 0.6, "hopDecay": 0.5 }
+    }
+  },
+
+  "vector": {
+    "dim": 4096,
+    "fields": ["title", "aliases", "body"],
+    "fingerprintAlgorithm": "sha256"
+  },
+
+  "math": {
+    "primary": "katex",
+    "fallback": "mathjax",
+    "report": true
+  },
+
+  "i18n": {
+    "languages": ["zh", "en"],
+    "sections": { "zh": "中文", "en": "English" },
+    "requireBoth": true
+  },
+
+  "dirs": {
+    "proj": "项目介绍 / Projects",
+    "design": "设计与优秀实现 / Designs",
+    "basis": "IT 设计基础 / IT Foundations",
+    "math": "数学 / Mathematics",
+    "cs": "计算机 / Computer Science"
+  },
+
+  "categories": {
+    "_root": "",
+    "inference": "推理与服务 / Inference & Serving",
+    "memory": "内存与缓存 / Memory & Cache",
+    "scheduling": "调度 / Scheduling",
+    "agents": "智能体 / Agents",
+    "retrieval": "检索与上下文 / Retrieval & Context",
+    "systems": "系统与运维 / Systems & Operations",
+    "software-design": "软件设计 / Software Design",
+    "architecture": "架构风格 / Architecture Styles",
+    "planning": "项目规划 / Project Planning",
+    "collaboration": "协作与版本 / Collaboration",
+    "testing": "测试策略 / Testing",
+    "math": "数学 / Mathematics",
+    "cs": "计算机 / Computer Science",
+    "cs/information-retrieval": "信息检索 / Information Retrieval"
+  },
+
+  "skeleton": {
+    "projectMinZhChars": 500
+  }
+}
