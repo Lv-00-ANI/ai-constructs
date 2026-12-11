@@ -1,0 +1,26 @@
+[
+ {
+  "id": "theories",
+  "label": "构造",
+  "parent": null,
+  "dir": "theories"
+ },
+ {
+  "id": "facts",
+  "label": "证据",
+  "parent": null,
+  "dir": "facts"
+ },
+ {
+  "id": "terms",
+  "label": "术语",
+  "parent": null,
+  "dir": "terms"
+ },
+ {
+  "id": "projects",
+  "label": "项目",
+  "parent": null,
+  "dir": "projects"
+ }
+]
