@@ -70,8 +70,31 @@ content/theories/orchestration/topology/K-0001/
 5. 改标签 id 等于移动目录，需要迁移记录；
 6. 同一标签下可以有多个类文件夹与散落构造。
 
-## 6 与种类根的关系
+## 6 种类根也是标签
 
-- `content/theories/`、`facts/`、`terms/`、`projects/` 是种类根；
-- 标签决定种类根**内部**的目录结构；
-- 两级叠加：种类根 → 标签路径 → 文件。
+种类根不是硬编码的目录，而是**标签树的顶层标签**：
+
+```json
+[
+  { "id": "theories", "label": "构造", "parent": null, "dir": "theories" },
+  { "id": "facts", "label": "证据", "parent": null, "dir": "facts" },
+  { "id": "terms", "label": "术语", "parent": null, "dir": "terms" },
+  { "id": "projects", "label": "项目", "parent": null, "dir": "projects" }
+]
+```
+
+- 一切目录来自标签树，包括顶层；
+- 顶层标签下可以有子标签，子标签下还可以有子标签；
+- 目录 = 从 `content/` 开始的标签路径；
+- 新增顶层种类 = 登记一个标签，不改代码。
+
+```
+content/
+  theories/                顶层标签 theories
+    memory/                子标签 memory
+      compression/         子标签 memory/compression
+        C-0001.md
+  facts/                   顶层标签 facts
+  terms/
+  projects/
+```

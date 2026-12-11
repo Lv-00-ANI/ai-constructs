@@ -23,7 +23,8 @@ site/              静态站点（派生）
 ## 2 根的规则
 
 - **唯一内容根是 `content/`**；
-- 根下按**内容种类**分四个子根：`theories`、`facts`、`terms`、`projects`；
+- 根下的一级目录也是标签（`theories`、`facts`、`terms`、`projects`），不是硬编码；
+- 标签树决定所有目录，见 `docs/09-tag-directory.md`；
 - `index/`、`site/` 是派生目录，不参与页面寻址；
 - `_meta/` 放机器数据，不进入文档集。
 
