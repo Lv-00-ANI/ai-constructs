@@ -85,12 +85,6 @@
    "minimum": 0,
    "maximum": 1
   },
-  "community": {
-   "type": "array",
-   "items": {
-    "type": "string"
-   }
-  },
   "predecessors": {
    "type": "array",
    "items": {
@@ -159,10 +153,18 @@
    "type": "string"
   },
   "class": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "所属构造类，最多一个"
+  },
+  "tags": {
    "type": "array",
    "items": {
     "type": "string"
-   }
+   },
+   "description": "自由标签，可多个"
   }
  },
  "additionalProperties": true
